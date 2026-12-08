@@ -1,0 +1,11 @@
+# Unreal generated-content ignores
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+*.sln
+
+# poddy.png is copied into Content/ by the user at setup time (see README.md);
+# the source of truth is assets/poddy.png at the repo root.
+Content/poddy.png
